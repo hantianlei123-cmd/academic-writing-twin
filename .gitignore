@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+references/memory/.snapshots/
+*.docx
+*.pdf
+*.aux
+*.log
+*.out
+*.toc

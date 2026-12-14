@@ -1,0 +1,31 @@
+{
+  "_comment": "UNINITIALIZED template. Run scripts/extract_format.py on a user-approved reference .docx/.pdf or customize after confirmation.",
+  "cn_font": "宋体",
+  "heading_font": "黑体",
+  "en_font": "Times New Roman",
+  "body_size_pt": 12.0,
+  "h1_size_pt": 16.0,
+  "h2_size_pt": 14.0,
+  "h3_size_pt": 12.0,
+  "h1_bold": true,
+  "h2_bold": true,
+  "h3_bold": true,
+  "line_spacing": 1.5,
+  "para_space_after_pt": 4.0,
+  "first_line_indent_pt": 24.0,
+  "table_font_cn": "宋体",
+  "caption_font_cn": "宋体",
+  "ref_font_cn": "宋体",
+  "ref_size_pt": 10.5,
+  "page_num_align": "center",
+  "header_rule": false,
+  "chapter_page_break": true,
+  "fig_width_cm": 14.2,
+  "appendix_fig_width_cm": 14.8,
+  "margins": {
+    "top_cm": 2.54,
+    "bottom_cm": 2.54,
+    "left_cm": 2.8,
+    "right_cm": 2.8
+  }
+}
